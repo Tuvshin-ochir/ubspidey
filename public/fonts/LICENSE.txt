@@ -1,0 +1,2 @@
+Tektur, Golos Text and Martian Mono are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Files are the Google Fonts woff2 subsets (latin, latin-ext, cyrillic, cyrillic-ext).

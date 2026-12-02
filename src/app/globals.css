@@ -1,0 +1,4 @@
+:root{--fd:'Tektur',system-ui,sans-serif;--fb:'Golos Text',system-ui,sans-serif;--fm:'Martian Mono',ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:#05060c;color:#f4eee4;font-family:var(--fb);-webkit-font-smoothing:antialiased}

@@ -1,0 +1,13 @@
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+
+# local secrets (real values go in the host's Variables)
+.env
+.env*.local
+
+# local content & uploads (production keeps them on a volume at DATA_DIR)
+/data/
+
+.DS_Store
